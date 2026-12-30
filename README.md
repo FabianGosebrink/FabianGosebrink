@@ -51,9 +51,9 @@
 ## ✍️ My latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [RAG From Scratch in TypeScript: Chunking and Embeddings](https://offering.solutions/blog/articles/2027/01/05/rag-from-scratch-typescript-chunking-embeddings/)
 - [We Have to Start Leading Teams](https://offering.solutions/blog/articles/2026/10/29/we-have-to-start-leading-teams/)
 - [New Pluralsight Course - Angular Deep Dive: Modern State with Signals and Signal Store](https://offering.solutions/blog/articles/2026/01/01/angular-signal-store-state-management/)
 - [Angular Signals vs RxJS – Answering the Questions Developers Ask](https://offering.solutions/blog/articles/2025/06/14/angular-signals-vs-rxjs/)
 - [Comparing Angular State Management: NgRx Classic, Signal Store, and the Events Plugin](https://offering.solutions/blog/articles/2025/05/13/angular-state-management-comparison/)
-- [Web Development Training – The Developer Academy](https://offering.solutions/blog/articles/2025/01/13/announcing-developer-academy/)
 <!-- BLOG-POST-LIST:END -->
